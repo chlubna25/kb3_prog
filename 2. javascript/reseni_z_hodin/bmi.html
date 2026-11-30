@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI kalkulačka</title>
+</head>
+<body>
+    <p id="bmi"></p>
+    <p id="vysledek"></p>
+    <script>
+        let vyska = Number(prompt("Zadej svou výšku [cm]:"));
+        let vaha = Number(prompt("Zadej svou váhu [kg]:"));
+
+        vyska = vyska / 100;
+
+        let bmi = vaha / (vyska * vyska);
+
+        document.getElementById("bmi").innerHTML
+            = "BMI skóre: " + bmi;
+        if (bmi < 18.5) {
+            document.getElementById("vysledek").innerHTML
+                = "Podváha";
+        } else if (bmi < 25) {
+            document.getElementById("vysledek").innerHTML
+                = "Norma";
+        } else if (bmi < 30) {
+            document.getElementById("vysledek").innerHTML
+                = "Nadváha";
+        } else {
+            document.getElementById("vysledek").innerHTML
+                = "Obezita";
+        }
+    </script>
+</body>
+</html>
