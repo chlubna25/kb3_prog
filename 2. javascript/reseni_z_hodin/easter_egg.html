@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easter egg</title>
+</head>
+<body>
+    <p onclick="kliknuti_tajna()">
+        Klikni na mě!
+    </p>
+    <p id="tajna"></p>
+
+    <script>
+        function kliknuti_tajna() {
+            let vystup = document.getElementById("tajna");
+            vystup.innerHTML
+             = "Easter egg 🥚🥚";
+
+            vystup.style.color = "purple";
+            vystup.style.fontWeight = "bold";
+        }
+    </script>
+</body>
+</html>
