@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Změna barev</title>
+</head>
+<body>
+    <div id="block" style="width:500px;height:500px">
+    </div>
+
+    <button onclick="zmenBarvu('red')">R</button>
+    <button onclick="zmenBarvu('green')">G</button>
+    <button onclick="zmenBarvu('blue')">B</button>
+
+    <script>
+        function zmenBarvu(color) {
+            document.getElementById("block").style.backgroundColor
+                = color;
+        }
+    </script>
+</body>
+</html>

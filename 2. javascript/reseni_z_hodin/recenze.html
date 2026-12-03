@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recence hvězdičky</title>
+</head>
+<body>
+    <p id="vystup"></p>
+    <button onclick="odeberHvezdu()">-</button>
+    <button onclick="pridejHvezdu()">+</button>
+
+    <script>
+        let hvezdicky = 0;
+
+        function odeberHvezdu() {
+            hvezdicky--;
+            if (hvezdicky < 0) {
+                hvezdicky = 0;
+            }
+            vykresli();
+        }
+
+        function pridejHvezdu() {
+            hvezdicky++;
+            if (hvezdicky > 5) {
+                hvezdicky = 5;
+            }
+            vykresli();
+        }
+
+        function vykresli() {
+            let vystup = "Recenze: ";
+            for (let i = 0; i < hvezdicky; i++) {
+                vystup += "⭐";
+            }
+            document.getElementById("vystup").innerHTML 
+                = vystup;
+        }
+    </script>
+</body>
+</html>
